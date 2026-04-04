@@ -1,7 +1,8 @@
 .env
-.venv
+.venv/
+.vscode/
 __pycache__/
 *.pyc
-data/
+vector_db/
 *.pdf
-test_azure.py
+.deployment
